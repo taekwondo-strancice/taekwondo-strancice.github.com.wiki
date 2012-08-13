@@ -1,0 +1,1 @@
+Welcome to the taekwondo-strancice.github.com wiki!
